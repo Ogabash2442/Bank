@@ -1,6 +1,0 @@
-{
-  "name": "Credence Enterprise Digital Banking",
-  "description": "Enterprise-grade digital banking platform with multi-currency transfers, billing codes verification, crypto suite, virtual cards, loans, DPS/FDR investments, and full admin governance.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
