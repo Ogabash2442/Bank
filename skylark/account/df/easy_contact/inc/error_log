@@ -1,2 +1,0 @@
-[22-Jun-2021 15:34:54 America/New_York] PHP Fatal error:  Class 'PHPMailer' not found in /home/buyscriptsdemo/public_html/include/easy_contact/inc/autoresponder.php on line 53
-[22-Jun-2021 15:35:21 America/New_York] PHP Notice:  Undefined variable: validFormDisplay in /home/buyscriptsdemo/public_html/include/easy_contact/inc/form.php on line 5
